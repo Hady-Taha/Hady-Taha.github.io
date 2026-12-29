@@ -58,10 +58,18 @@ const coverLink = computed(() => (shots.value.length ? '' : props.project.href |
 // side by side, slightly stepped, on wide ones. Three to six form a wall.
 const layout = computed(() => (shots.value.length > 2 ? 'wall' : shots.value.length === 2 ? 'pair' : 'single'))
 
+// How wide the caption and the windows under it stand inside the frame. The
+// widths leave room above and below for the drift the frame gives them on scroll.
+const block = {
+  single: 'w-[72%] md:w-[54%] lg:w-[50%]',
+  pair: 'w-[88%] md:w-[90%]',
+  wall: 'w-[86%] md:w-[78%] lg:w-[84%]',
+}
+
 const holder = {
-  single: 'flex w-[72%] justify-center md:w-[54%]',
-  pair: 'flex w-[88%] items-start justify-center md:w-[90%]',
-  wall: 'grid w-[86%] grid-cols-2 gap-2.5 md:w-[78%] md:grid-cols-3 md:gap-4 lg:w-[84%] lg:gap-5',
+  single: 'flex justify-center',
+  pair: 'flex items-start justify-center',
+  wall: 'grid grid-cols-2 gap-2.5 md:grid-cols-3 md:gap-4 lg:gap-5',
 }
 
 const windowBar = {
@@ -103,63 +111,74 @@ function leave() {
     >
       <!-- Frame: wipes open on scroll; what is inside drifts and settles. -->
       <div
-        class="relative overflow-hidden rounded-[4px] bg-raised md:aspect-[2/1]"
-        :class="layout === 'wall' ? 'aspect-[4/5]' : 'aspect-[4/3]'"
+        class="relative overflow-hidden rounded-[4px] bg-raised md:aspect-[16/9] lg:aspect-[2/1]"
+        :class="layout === 'wall' ? 'aspect-[3/4]' : 'aspect-[6/5]'"
         data-reveal="clip"
       >
         <!-- Screenshots sit whole in plain windows on the neutral frame, so each
              product keeps its own colours and nothing of it is cropped away. -->
         <div v-if="shots.length" class="absolute inset-x-0 -inset-y-[7%] grid place-items-center" data-parallax>
-          <div :class="holder[layout]">
-            <component
-              :is="shot.href ? 'a' : 'div'"
-              v-for="(shot, i) in shots"
-              :key="shot.image"
-              :href="shot.href || undefined"
-              :target="shot.href ? '_blank' : undefined"
-              :rel="shot.href ? 'noopener noreferrer' : undefined"
-              :aria-label="shot.href ? `${ui.work.view}: ${shot.name}` : undefined"
-              class="relative block shrink-0 overflow-hidden bg-white ring-1 ring-black/10 transition-transform duration-1200 ease-expo hover:z-20 hover:scale-[1.025]"
-              :class="[
-                shotLayout(i),
-                layout === 'wall'
-                  ? 'rounded-[5px] shadow-[0_16px_32px_-16px_rgb(0_0_0/0.45)] md:rounded-md'
-                  : 'rounded-md shadow-[0_32px_64px_-32px_rgb(0_0_0/0.45)] md:rounded-lg',
-              ]"
-              @pointerenter="enter($event, shot.href)"
-              @pointerleave="leave"
-            >
-              <span
-                class="flex items-center border-b border-black/8 font-mono leading-none text-black/45"
-                :class="windowBar[layout]"
-                dir="ltr"
+          <div :class="block[layout]">
+            <!-- The caption shares the windows' edges and travels with them, so it
+                 never drifts into them or sits stranded in the frame's corners. -->
+            <div class="type-label flex items-baseline justify-between gap-4 pb-3 text-fg md:pb-4">
+              <span>{{ ui.work.figure }} {{ pad(index) }}</span>
+              <span>{{ project.category }}</span>
+            </div>
+            <div :class="holder[layout]">
+              <component
+                :is="shot.href ? 'a' : 'div'"
+                v-for="(shot, i) in shots"
+                :key="shot.image"
+                :href="shot.href || undefined"
+                :target="shot.href ? '_blank' : undefined"
+                :rel="shot.href ? 'noopener noreferrer' : undefined"
+                :aria-label="shot.href ? `${ui.work.view}: ${shot.name}` : undefined"
+                class="relative block shrink-0 overflow-hidden bg-white ring-1 ring-black/10 transition-transform duration-1200 ease-expo hover:z-20 hover:scale-[1.025]"
+                :class="[
+                  shotLayout(i),
+                  layout === 'wall'
+                    ? 'rounded-[5px] shadow-[0_16px_32px_-16px_rgb(0_0_0/0.45)] md:rounded-md'
+                    : 'rounded-md shadow-[0_32px_64px_-32px_rgb(0_0_0/0.45)] md:rounded-lg',
+                ]"
+                @pointerenter="enter($event, shot.href)"
+                @pointerleave="leave"
               >
-                <span class="size-1.5 shrink-0 rounded-full bg-black/15" aria-hidden="true" />
-                <span v-if="shot.host" class="truncate">{{ shot.host }}</span>
-              </span>
-              <img
-                :src="asset(shot.image)"
-                :alt="`${shot.name} ${ui.work.preview}`"
-                class="block h-auto w-full"
-                loading="lazy"
-              />
-            </component>
+                <span
+                  class="flex items-center border-b border-black/8 font-mono leading-none text-black/45"
+                  :class="windowBar[layout]"
+                  dir="ltr"
+                >
+                  <span class="size-1.5 shrink-0 rounded-full bg-black/15" aria-hidden="true" />
+                  <span v-if="shot.host" class="truncate">{{ shot.host }}</span>
+                </span>
+                <img
+                  :src="asset(shot.image)"
+                  :alt="`${shot.name} ${ui.work.preview}`"
+                  class="block h-auto w-full"
+                  loading="lazy"
+                />
+              </component>
+            </div>
           </div>
         </div>
 
-        <div v-else class="absolute inset-x-0 -inset-y-[7%]" data-parallax>
-          <div class="size-full transition-transform duration-1200 ease-expo group-hover:scale-[1.035]">
-            <ProjectCover :variant="project.cover" :active="hovered" />
+        <template v-else>
+          <div class="absolute inset-x-0 -inset-y-[7%]" data-parallax>
+            <div class="size-full transition-transform duration-1200 ease-expo group-hover:scale-[1.035]">
+              <ProjectCover :variant="project.cover" :active="hovered" />
+            </div>
           </div>
-        </div>
 
-        <div
-          class="type-label pointer-events-none absolute inset-x-0 top-0 flex justify-between p-4 md:p-5"
-          :class="shots.length ? 'text-fg' : captionTone[project.cover]"
-        >
-          <span>{{ ui.work.figure }} {{ pad(index) }}</span>
-          <span>{{ project.category }}</span>
-        </div>
+          <!-- Over artwork the caption sits in the frame's top corners. -->
+          <div
+            class="type-label pointer-events-none absolute inset-x-0 top-0 flex justify-between p-4 md:p-5"
+            :class="captionTone[project.cover]"
+          >
+            <span>{{ ui.work.figure }} {{ pad(index) }}</span>
+            <span>{{ project.category }}</span>
+          </div>
+        </template>
       </div>
     </component>
 
