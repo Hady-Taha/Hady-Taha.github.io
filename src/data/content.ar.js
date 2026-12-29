@@ -27,9 +27,7 @@ export default {
 
   email: 'contact@hady-taha.com',
 
-  // PLACEHOLDER: LinkedIn only.
   socials: [
-    { label: 'LinkedIn', href: '#' },
     { label: 'GitHub', href: 'https://github.com/Hady-Taha' },
   ],
 

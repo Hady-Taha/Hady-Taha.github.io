@@ -3,8 +3,8 @@
  *
  * Everything here comes from Hady's own profile, kept short on purpose: the
  * page should read in seconds. Nothing is invented. Where a detail was not
- * supplied (email, profile links, university) there is a PLACEHOLDER comment,
- * and the field is left empty or generic.
+ * supplied (the university) there is a PLACEHOLDER comment, and the field is
+ * left out.
  *
  * The layout adapts on its own: the hero statement wraps to any text, and
  * lists grow and shrink with their arrays.
@@ -32,9 +32,7 @@ export default {
 
   email: 'contact@hady-taha.com',
 
-  // PLACEHOLDER: replace LinkedIn's '#' with your profile URL.
   socials: [
-    { label: 'LinkedIn', href: '#' },
     { label: 'GitHub', href: 'https://github.com/Hady-Taha' },
   ],
 
