@@ -32,9 +32,9 @@ export default {
 
   email: 'contact@hady-taha.com',
 
-  socials: [
-    { label: 'GitHub', href: 'https://github.com/Hady-Taha' },
-  ],
+  // Profile links for the Contact section, e.g. { label: 'GitHub', href: 'https://…' }.
+  // While the list is empty, the "Elsewhere" column is hidden.
+  socials: [],
 
   about: {
     // Large statement that lights up word by word as it scrolls into view.
@@ -210,7 +210,6 @@ export default {
       copy: 'Copy',
       copied: 'Copied',
       elsewhere: 'Elsewhere',
-      built: 'Built with Vue, Tailwind CSS and GSAP',
       top: 'Back to top',
     },
   },

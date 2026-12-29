@@ -78,7 +78,8 @@ async function copyEmail() {
           </div>
         </div>
 
-        <div class="col-span-12 lg:col-span-3 lg:col-start-10">
+        <!-- Shown only while there are profile links to list. -->
+        <div v-if="site.socials?.length" class="col-span-12 lg:col-span-3 lg:col-start-10">
           <p class="type-label text-muted">{{ ui.contact.elsewhere }}</p>
           <ul class="mt-4 space-y-2.5 text-lg">
             <li v-for="social in site.socials" :key="social.label">
@@ -93,7 +94,6 @@ async function copyEmail() {
 
       <div class="type-label mt-20 flex flex-wrap items-center justify-between gap-x-6 gap-y-3 text-muted md:mt-28">
         <span>© {{ year }} {{ site.name }}</span>
-        <span class="hidden md:inline">{{ ui.contact.built }}</span>
         <a
           href="#top"
           class="transition-colors duration-500 hover:text-fg"

@@ -27,9 +27,8 @@ export default {
 
   email: 'contact@hady-taha.com',
 
-  socials: [
-    { label: 'GitHub', href: 'https://github.com/Hady-Taha' },
-  ],
+  // Profile links for the Contact section. While the list is empty, its column is hidden.
+  socials: [],
 
   about: {
     statement: 'ثلاث سنوات في بناء برمجيات يعتمد عليها الناس، منها منصة تخدم أكثر من 200,000 مستخدم.',
@@ -185,7 +184,6 @@ export default {
       copy: 'نسخ',
       copied: 'تم النسخ',
       elsewhere: 'حسابات أخرى',
-      built: 'بُني باستخدام Vue و Tailwind CSS و GSAP',
       top: 'العودة إلى الأعلى',
     },
   },
