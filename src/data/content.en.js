@@ -66,7 +66,7 @@ export default {
     {
       title: 'Educational Platforms',
       kind: 'Egypt and Algeria',
-      category: 'Egypt & Algeria',
+      category: 'Platforms',
       summary:
         'Production platforms for teachers and educational businesses in Egypt and Algeria, some built from scratch.',
       fact: { value: '20+', label: 'Platforms in production' },
