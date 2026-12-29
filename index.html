@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>__SITE_TITLE__</title>
+    <meta name="description" content="__SITE_DESCRIPTION__" />
+    <meta property="og:title" content="__SITE_TITLE__" />
+    <meta property="og:description" content="__SITE_DESCRIPTION__" />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#F3F2EE" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <script>
+      // Apply the colour scheme and the language direction before first paint.
+      ;(function () {
+        var root = document.documentElement
+        try {
+          var saved = localStorage.getItem('theme')
+          var dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches
+          root.classList.toggle('dark', dark)
+          if (dark) document.querySelector('meta[name="theme-color"]').content = '#0E0E0D'
+        } catch (e) {}
+        try {
+          var lang =
+            new URLSearchParams(location.search).get('lang') ||
+            localStorage.getItem('lang') ||
+            (navigator.language || '').slice(0, 2)
+          if (lang === 'ar') {
+            root.lang = 'ar'
+            root.dir = 'rtl'
+          }
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

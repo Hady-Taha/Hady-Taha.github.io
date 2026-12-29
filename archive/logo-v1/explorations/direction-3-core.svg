@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 120" width="660" height="120" role="img" aria-label="Direction 3: Core">
+  <title>Direction 3: Core</title>
+  <path fill="#121211" fill-rule="evenodd" d="M0 0H75V39H0Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M81 0H120V75H81Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M45 81H120V120H45Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M0 45H39V120H0Z"/>
+  <path fill="#F0481F" fill-rule="evenodd" d="M45 45H75V75H45Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M164 29H175.16V55.97H202.44V29H213.6V91H202.44V65.58H175.16V91H164Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M222.9 91L248.01 29H256.07L281.18 91H269.98L264.7 77.98H239.38L234.1 91ZM252.04 46.71L260.81 68.37H243.27Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M290.48 29H312.18A31 31 0 0 1 312.18 91H290.48ZM301.64 38.61V81.39H312.18A19.84 21.39 0 0 0 312.18 38.61Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M348.14 29H360.52L375.42 52L390.32 29H402.7L381 62.48V91H369.84V62.48Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M428.74 29H477.1V38.61H458.5V91H447.34V38.61H428.74Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M475.24 91L500.35 29H508.41L533.52 91H522.32L517.04 77.98H491.72L486.44 91ZM504.38 46.71L513.15 68.37H495.61Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M542.82 29H553.98V55.97H581.26V29H592.42V91H581.26V65.58H553.98V91H542.82Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M601.72 91L626.83 29H634.89L660 91H648.8L643.52 77.98H618.2L612.92 91ZM630.86 46.71L639.63 68.37H622.09Z"/>
+</svg>

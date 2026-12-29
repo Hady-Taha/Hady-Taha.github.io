@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Hady Taha</title>
+  <rect id="tile" width="32" height="32" rx="7" fill="#121211"/>
+  <path id="pillar" fill="#EDEBE5" d="M6 6H10V18H16V22H10V28H6Z"/>
+  <path id="post" fill="#EDEBE5" d="M18 12H22V28H18Z"/>
+  <path id="cap" fill="#FF5A2E" d="M12 6H28V10H12Z"/>
+</svg>

@@ -1,0 +1,371 @@
+@import "tailwindcss";
+
+/* Set-aside components are kept for reference, not for their class names. */
+@source not "../archive";
+/* Logo files and their brand sheet are not part of the site. */
+@source not "../brand";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ------------------------------------------------------------------ tokens */
+
+@layer base {
+  :root {
+    /* Latin first; Arabic letters fall through to Alexandria in both stacks. */
+    --sans: "Mona Sans Variable", "Alexandria Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "Geist Mono Variable", "Alexandria Variable", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    --expo: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Paper: the light scheme. Also used inside .tone-invert on the dark site. */
+  :root,
+  .dark .tone-invert {
+    color-scheme: light;
+    --bg: #f3f2ee;
+    --bg-raised: #e9e7e1;
+    --fg: #121211;
+    --fg-muted: #66645e;
+    --fg-faint: #a29f97;
+    --line: rgb(18 18 17 / 0.14);
+    --accent: #f0481f;
+    --accent-ink: #c8300d;
+  }
+
+  /* Ink: the dark scheme. Also used inside .tone-invert on the light site. */
+  .dark,
+  :root:not(.dark) .tone-invert {
+    color-scheme: dark;
+    --bg: #0e0e0d;
+    --bg-raised: #181817;
+    --fg: #edebe5;
+    --fg-muted: #9b988f;
+    --fg-faint: #5e5c56;
+    --line: rgb(237 235 229 / 0.15);
+    --accent: #ff5a2e;
+    --accent-ink: #ff6b42;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    background: var(--bg);
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--sans);
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  .tone-invert {
+    background: var(--bg);
+    color: var(--fg);
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: #121211;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 2px;
+  }
+
+  button {
+    cursor: pointer;
+  }
+}
+
+@theme inline {
+  --font-sans: var(--sans);
+  --font-mono: var(--mono);
+  --ease-expo: var(--expo);
+
+  --color-bg: var(--bg);
+  --color-raised: var(--bg-raised);
+  --color-fg: var(--fg);
+  --color-muted: var(--fg-muted);
+  --color-faint: var(--fg-faint);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-ink: var(--accent-ink);
+}
+
+/* ------------------------------------------------------------ type + layout */
+
+/* Page gutter. Every section sits on the same left and right edge. */
+@utility container-x {
+  width: 100%;
+  max-width: 120rem;
+  margin-inline: auto;
+  padding-inline: clamp(1.25rem, 4vw, 4rem);
+}
+
+/* Small mono caption: indexes, metadata, eyebrows. */
+@utility type-label {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  line-height: 1.45;
+  font-weight: 450;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* Large statements. Slightly wide and tight, the site's headline voice. */
+@utility type-display {
+  font-stretch: 110%;
+  font-weight: 540;
+  line-height: 1;
+  letter-spacing: -0.035em;
+}
+
+/* Underline that draws in from the left and leaves to the right. */
+@utility link-line {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-repeat: no-repeat;
+  background-position: 100% 100%;
+  background-size: 0% 1px;
+  transition: background-size 0.6s var(--expo);
+
+  &:hover,
+  &:focus-visible {
+    background-position: 0% 100%;
+    background-size: 100% 1px;
+  }
+
+  /* Right-to-left: mirror it. */
+  &:where([dir="rtl"] *) {
+    background-position: 0% 100%;
+  }
+
+  &:where([dir="rtl"] *):hover,
+  &:where([dir="rtl"] *):focus-visible {
+    background-position: 100% 100%;
+  }
+}
+
+/* -------------------------------------------------------------- components */
+
+@layer components {
+  /* Pill button. A second colour rises from below on hover. */
+  .btn {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.625rem;
+    height: 3rem;
+    padding-inline: 1.375rem;
+    overflow: hidden;
+    border-radius: 999px;
+    font-size: 0.9375rem;
+    font-weight: 520;
+    letter-spacing: -0.005em;
+    white-space: nowrap;
+    transition: color 0.5s var(--expo);
+  }
+
+  .btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    transform: translateY(102%);
+    transition: transform 0.6s var(--expo);
+  }
+
+  .btn:hover::before,
+  .btn:focus-visible::before {
+    transform: translateY(0);
+  }
+
+  .btn-solid {
+    background: var(--fg);
+    color: var(--bg);
+  }
+
+  .btn-solid::before {
+    background: var(--accent);
+  }
+
+  .btn-solid:hover,
+  .btn-solid:focus-visible {
+    color: #121211;
+  }
+
+  .btn-line {
+    box-shadow: inset 0 0 0 1px var(--line);
+    color: var(--fg);
+  }
+
+  .btn-line::before {
+    background: var(--fg);
+  }
+
+  .btn-line:hover,
+  .btn-line:focus-visible {
+    color: var(--bg);
+  }
+
+  /* Text that rolls up to reveal a copy of itself. Used on nav links. */
+  .roll {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+  }
+
+  .roll > span {
+    position: relative;
+    display: block;
+    transition: transform 0.6s var(--expo);
+  }
+
+  .roll > span::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 100%;
+    inset-inline-start: 0;
+  }
+
+  a:hover > .roll > span,
+  a:focus-visible > .roll > span {
+    transform: translateY(-100%);
+  }
+
+  /* Arrow that exits top-right while its twin enters from bottom-left. */
+  .arrow-swap {
+    display: inline-grid;
+    overflow: hidden;
+  }
+
+  .arrow-swap > * {
+    grid-area: 1 / 1;
+    transition: transform 0.6s var(--expo);
+  }
+
+  .arrow-swap > :last-child {
+    transform: translate(-120%, 120%);
+  }
+
+  .group:hover .arrow-swap > :first-child,
+  .group:focus-visible .arrow-swap > :first-child {
+    transform: translate(120%, -120%);
+  }
+
+  .group:hover .arrow-swap > :last-child,
+  .group:focus-visible .arrow-swap > :last-child {
+    transform: translate(0, 0);
+  }
+
+  /* Lines split by GSAP SplitText: keep descenders inside the reveal mask. */
+  .split-line-mask {
+    padding-bottom: 0.14em;
+    margin-bottom: -0.14em;
+  }
+
+  .skip-link {
+    position: fixed;
+    top: 0.75rem;
+    inset-inline-start: 0.75rem;
+    z-index: 100;
+    padding: 0.625rem 1rem;
+    border-radius: 999px;
+    background: var(--fg);
+    color: var(--bg);
+    font-size: 0.875rem;
+    transform: translateY(-200%);
+  }
+
+  .skip-link:focus-visible {
+    transform: translateY(0);
+  }
+}
+
+/* ------------------------------------------------------------------ arabic */
+
+/*
+ * These rules are deliberately outside any layer, so they win over utilities.
+ *
+ * Arabic is a joined script: letter-spacing pulls the letters apart, and its
+ * taller forms and marks need more room between lines than Latin capitals do.
+ */
+:lang(ar) {
+  letter-spacing: 0;
+}
+
+.type-display:lang(ar) {
+  font-weight: 600;
+  line-height: 1.32;
+}
+
+.type-lede:lang(ar) {
+  line-height: 1.42;
+}
+
+.type-label:lang(ar) {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  text-transform: none;
+}
+
+/* Split lines need taller masks so marks and tails are not cut. */
+.split-line-mask:lang(ar) {
+  padding-block: 0.2em;
+  margin-block: -0.2em;
+}
+
+/* Directional arrows point the other way. */
+[dir="rtl"] .arrow-swap,
+[dir="rtl"] .icon-arrow {
+  scale: -1 1;
+}
+
+/* Hero content stays hidden until fonts are in, so nothing flashes unstyled. */
+.hero-el {
+  visibility: hidden;
+}
+
+.is-ready .hero-el {
+  visibility: visible;
+}
+
+/* Fine paper grain over the whole page. */
+.grain {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.07;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Theme switch: the new scheme opens as a circle from the toggle. */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
+}

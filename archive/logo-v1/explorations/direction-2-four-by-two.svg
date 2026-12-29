@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 226" width="430" height="226" role="img" aria-label="Direction 2: Four by two">
+  <title>Direction 2: Four by two</title>
+  <path fill="#121211" fill-rule="evenodd" d="M0 0H18V43.5H70V0H88V100H70V59H18V100H0Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M114 100L151.5 0H164.5L202 100H184.11L176.24 79H139.76L131.89 100ZM158 30.37L170.42 63.5H145.58Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M228 0H266A50 50 0 0 1 266 100H228ZM246 15.5V84.5H266A32 34.5 0 0 0 266 15.5Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M342 0H361.96L386 37.09L410.04 0H430L395 54V100H377V54Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M0 126H88V141.5H53V226H35V141.5H0Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M114 226L151.5 126H164.5L202 226H184.11L176.24 205H139.76L131.89 226ZM158 156.37L170.42 189.5H145.58Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M228 126H246V169.5H298V126H316V226H298V185H246V226H228Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M342 226L379.5 126H392.5L430 226H412.11L404.24 205H367.76L359.89 226ZM386 156.37L398.42 189.5H373.58Z"/>
+</svg>

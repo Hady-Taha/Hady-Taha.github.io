@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Hady Taha mark">
+  <title>Hady Taha mark</title>
+  <rect id="background" width="240" height="240" fill="#F3F2EE"/>
+  <g id="mark">
+    <path id="pillar" fill="#121211" d="M60 59H89V125H122V154H89V187H60Z"/>
+    <path id="post" fill="#121211" d="M126 92H155V187H126Z"/>
+    <path id="cap" fill="#F0481F" d="M93 59H188V88H93Z"/>
+  </g>
+</svg>

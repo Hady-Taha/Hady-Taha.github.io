@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="HT monogram">
+  <title>HT monogram</title>
+  <rect id="background" width="240" height="240" fill="#121211"/>
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M60 60H80V180H60Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M160 60H180V180H160Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M86 100H154V118H86Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M110 118H130V180H110Z"/>
+  </g>
+</svg>

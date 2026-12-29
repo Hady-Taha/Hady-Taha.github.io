@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" width="800" height="100" role="img" aria-label="Hady Taha">
+  <title>Hady Taha</title>
+  <g id="wordmark" fill="#121211" fill-rule="evenodd">
+    <path id="hady-H" d="M0 0H18V43.5H62V0H80V100H62V59H18V100H0Z"/>
+    <path id="hady-A" d="M95 100L135.5 0H148.5L189 100H170.93L162.42 79H121.58L113.07 100ZM142 28.57L156.15 63.5H127.85Z"/>
+    <path id="hady-D" d="M204 0H239A50 50 0 0 1 239 100H204ZM222 15.5V84.5H239A32 34.5 0 0 0 239 15.5Z"/>
+    <path id="hady-Y" d="M297 0H316.96L341 37.09L365.04 0H385L350 54V100H332V54Z"/>
+    <path id="taha-T" d="M427 0H505V15.5H475V100H457V15.5H427Z"/>
+    <path id="taha-A" d="M502 100L542.5 0H555.5L596 100H577.93L569.42 79H528.58L520.07 100ZM549 28.57L563.15 63.5H534.85Z"/>
+    <path id="taha-H" d="M611 0H629V43.5H673V0H691V100H673V59H629V100H611Z"/>
+    <path id="taha-A-2" d="M706 100L746.5 0H759.5L800 100H781.93L773.42 79H732.58L724.07 100ZM753 28.57L767.15 63.5H738.85Z"/>
+  </g>
+</svg>

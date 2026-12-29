@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hady Taha: identity</title>
+<style>
+  :root { --ink: #121211; --paper: #F3F2EE; --night: #0E0E0D; --bone: #EDEBE5; --orange: #F0481F; --line: rgb(18 18 17 / .14); --muted: #66645e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.55 "Segoe UI", system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+  main { max-width: 1120px; margin: 0 auto; padding: 72px 32px 96px; }
+  header p { max-width: 54ch; color: var(--muted); margin: 14px 0 0; }
+  h1 { font-size: 15px; font-weight: 600; margin: 0; }
+  h2 { font: 500 12px/1.4 ui-monospace, Consolas, monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 0 0 16px; padding-top: 14px; border-top: 1px solid var(--line); }
+  section { margin-top: 72px; }
+  svg { display: block; width: 100%; height: auto; }
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .stage { display: flex; align-items: center; justify-content: center; border-radius: 6px; min-height: 280px; padding: 48px; background: #e9e7e1; }
+  .stage.night { background: var(--night); }
+  .stage.tall { min-height: 360px; }
+  .stage > svg, .stage > span { width: min(100%, 440px); }
+  .stage.mark > svg { width: 132px; }
+  .stage.wide > svg { width: min(100%, 880px); }
+  .row { display: flex; align-items: flex-end; gap: 36px; flex-wrap: wrap; justify-content: center; }
+  .row span { display: block; }
+  .quad { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 28px; }
+  .notes b { display: block; font-weight: 600; margin-bottom: 4px; }
+  .notes p { margin: 0; color: var(--muted); font-size: 15px; }
+  .swatches { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .swatch { border-radius: 6px; padding: 20px; min-height: 150px; display: flex; flex-direction: column; justify-content: flex-end; border: 1px solid var(--line); font-size: 14px; }
+  .swatch span { font-family: ui-monospace, Consolas, monospace; font-size: 13px; }
+  .swatch em { font-style: normal; opacity: .65; font-size: 13px; }
+  .tab { display: inline-flex; align-items: center; gap: 10px; padding: 10px 44px 10px 14px; border-radius: 10px 10px 0 0; font-size: 13px; }
+  .tab svg { width: 16px; height: 16px; flex: none; }
+  .icons { display: flex; align-items: flex-end; gap: 28px; }
+  .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .card { border: 1px solid var(--line); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+  .card .art { background: #e9e7e1; padding: 36px 28px; min-height: 190px; display: flex; align-items: center; justify-content: center; }
+  .card .art svg { width: 100%; max-height: 110px; }
+  .card .text { padding: 20px; font-size: 15px; }
+  .card .text b { display: block; margin-bottom: 6px; }
+  .card .text p { margin: 0 0 10px; color: var(--muted); }
+  .card .text i { font-style: normal; font-size: 13px; font-family: ui-monospace, Consolas, monospace; letter-spacing: .03em; }
+  .chosen { color: #c8300d; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  td { padding: 9px 0; border-bottom: 1px solid var(--line); }
+  td:first-child { font-family: ui-monospace, Consolas, monospace; font-size: 13px; padding-right: 24px; white-space: nowrap; }
+  td:last-child { color: var(--muted); }
+  @media (max-width: 820px) {
+    .duo, .cards, .notes { grid-template-columns: 1fr; }
+    .quad, .swatches { grid-template-columns: 1fr 1fr; }
+    .stage { padding: 32px; min-height: 200px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Hady Taha: identity</h1>
+    <p>A monogram, a wordmark and the proportions that tie them together. Charcoal, off-white and one orange stroke.</p>
+  </header>
+
+  <section>
+    <h2>Primary logo</h2>
+    <div class="duo">
+      <div class="stage tall"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 812 120" role="img" aria-label="Hady Taha">
+  <g id="monogram">
+    <path id="h-post-left" fill="#121211" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#121211" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#121211" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#F0481F" d="M50 58H70V120H50Z"/>
+  </g>
+  <g id="wordmark" fill="#121211" fill-rule="evenodd">
+    <path id="hady-H" d="M172 40H186.4V74.8H221.6V40H236V120H221.6V87.2H186.4V120H172Z"/>
+    <path id="hady-A" d="M248 120L280.4 40H290.8L323.2 120H308.74L301.94 103.2H269.26L262.46 120ZM285.6 62.86L296.92 90.8H274.28Z"/>
+    <path id="hady-D" d="M335.2 40H363.2A40 40 0 0 1 363.2 120H335.2ZM349.6 52.4V107.6H363.2A25.6 27.6 0 0 0 363.2 52.4Z"/>
+    <path id="hady-Y" d="M409.6 40H425.57L444.8 69.67L464.03 40H480L452 83.2V120H437.6V83.2Z"/>
+    <path id="taha-T" d="M513.6 40H576V52.4H552V120H537.6V52.4H513.6Z"/>
+    <path id="taha-A" d="M573.6 120L606 40H616.4L648.8 120H634.34L627.54 103.2H594.86L588.06 120ZM611.2 62.86L622.52 90.8H599.88Z"/>
+    <path id="taha-H" d="M660.8 40H675.2V74.8H710.4V40H724.8V120H710.4V87.2H675.2V120H660.8Z"/>
+    <path id="taha-A-2" d="M736.8 120L769.2 40H779.6L812 120H797.54L790.74 103.2H758.06L751.26 120ZM774.4 62.86L785.72 90.8H763.08Z"/>
+  </g>
+</svg>
+</div>
+      <div class="stage tall night"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 812 120" role="img" aria-label="Hady Taha">
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M50 58H70V120H50Z"/>
+  </g>
+  <g id="wordmark" fill="#EDEBE5" fill-rule="evenodd">
+    <path id="hady-H" d="M172 40H186.4V74.8H221.6V40H236V120H221.6V87.2H186.4V120H172Z"/>
+    <path id="hady-A" d="M248 120L280.4 40H290.8L323.2 120H308.74L301.94 103.2H269.26L262.46 120ZM285.6 62.86L296.92 90.8H274.28Z"/>
+    <path id="hady-D" d="M335.2 40H363.2A40 40 0 0 1 363.2 120H335.2ZM349.6 52.4V107.6H363.2A25.6 27.6 0 0 0 363.2 52.4Z"/>
+    <path id="hady-Y" d="M409.6 40H425.57L444.8 69.67L464.03 40H480L452 83.2V120H437.6V83.2Z"/>
+    <path id="taha-T" d="M513.6 40H576V52.4H552V120H537.6V52.4H513.6Z"/>
+    <path id="taha-A" d="M573.6 120L606 40H616.4L648.8 120H634.34L627.54 103.2H594.86L588.06 120ZM611.2 62.86L622.52 90.8H599.88Z"/>
+    <path id="taha-H" d="M660.8 40H675.2V74.8H710.4V40H724.8V120H710.4V87.2H675.2V120H660.8Z"/>
+    <path id="taha-A-2" d="M736.8 120L769.2 40H779.6L812 120H797.54L790.74 103.2H758.06L751.26 120ZM774.4 62.86L785.72 90.8H763.08Z"/>
+  </g>
+</svg>
+</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it is built</h2>
+    <div class="stage wide"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-62 -16 912 152" role="img" aria-label="How the logo is built" font-family="ui-monospace, Consolas, monospace"><line x1="-30" x2="842" y1="0" y2="0" stroke="#F0481F" stroke-width="0.8" stroke-dasharray="5 4"/><line x1="-30" x2="842" y1="40" y2="40" stroke="#F0481F" stroke-width="0.8" stroke-dasharray="5 4"/><line x1="-30" x2="842" y1="120" y2="120" stroke="#F0481F" stroke-width="0.8" stroke-dasharray="5 4"/><line x1="-16" x2="-16" y1="0" y2="40" stroke="#121211" stroke-width="0.8"/><line x1="-20" x2="-12" y1="0" y2="0" stroke="#121211" stroke-width="0.8"/><line x1="-20" x2="-12" y1="40" y2="40" stroke="#121211" stroke-width="0.8"/><text x="-26" y="23.5" text-anchor="end" font-size="10" fill="#121211">1/3</text><line x1="-16" x2="-16" y1="40" y2="120" stroke="#121211" stroke-width="0.8"/><line x1="-20" x2="-12" y1="40" y2="40" stroke="#121211" stroke-width="0.8"/><line x1="-20" x2="-12" y1="120" y2="120" stroke="#121211" stroke-width="0.8"/><text x="-26" y="83.5" text-anchor="end" font-size="10" fill="#121211">2/3</text>  <g id="monogram"><path id="h-post-left" fill="#121211" d="M0 0H20V120H0Z"/><path id="h-post-right" fill="#121211" d="M100 0H120V120H100Z"/><path id="t-bar" fill="#121211" d="M26 40H94V58H26Z"/><path id="t-stem" fill="#F0481F" d="M50 58H70V120H50Z"/></g>  <g id="wordmark" fill="#121211" fill-rule="evenodd"><path id="hady-H" d="M172 40H186.4V74.8H221.6V40H236V120H221.6V87.2H186.4V120H172Z"/><path id="hady-A" d="M248 120L280.4 40H290.8L323.2 120H308.74L301.94 103.2H269.26L262.46 120ZM285.6 62.86L296.92 90.8H274.28Z"/><path id="hady-D" d="M335.2 40H363.2A40 40 0 0 1 363.2 120H335.2ZM349.6 52.4V107.6H363.2A25.6 27.6 0 0 0 363.2 52.4Z"/><path id="hady-Y" d="M409.6 40H425.57L444.8 69.67L464.03 40H480L452 83.2V120H437.6V83.2Z"/><path id="taha-T" d="M513.6 40H576V52.4H552V120H537.6V52.4H513.6Z"/><path id="taha-A" d="M573.6 120L606 40H616.4L648.8 120H634.34L627.54 103.2H594.86L588.06 120ZM611.2 62.86L622.52 90.8H599.88Z"/><path id="taha-H" d="M660.8 40H675.2V74.8H710.4V40H724.8V120H710.4V87.2H675.2V120H660.8Z"/><path id="taha-A-2" d="M736.8 120L769.2 40H779.6L812 120H797.54L790.74 103.2H758.06L751.26 120ZM774.4 62.86L785.72 90.8H763.08Z"/></g></svg></div>
+    <div class="notes">
+      <div><b>One beam, two letters</b><p>The bar of the H is the bar of the T. The stem of the T stands between the two posts, and it is the only orange stroke.</p></div>
+      <div><b>A reveal on each side</b><p>Two narrow gaps free the T from the posts, so both letters still read when the mark is printed in a single colour.</p></div>
+      <div><b>Two thirds</b><p>The T is two thirds the height of the H. The wordmark is set at exactly that height, on the same baseline.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Monogram</h2>
+    <div class="quad">
+      <div class="stage mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#121211" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#121211" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#121211" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#F0481F" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</div>
+      <div class="stage mark night"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</div>
+      <div class="stage mark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram" fill="#121211">
+    <path id="h-post-left" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" d="M100 0H120V120H100Z"/>
+    <path id="t" d="M26 40H94V58H70V120H50V58H26Z"/>
+  </g>
+</svg>
+</div>
+      <div class="stage mark night"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram" fill="#EDEBE5">
+    <path id="h-post-left" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" d="M100 0H120V120H100Z"/>
+    <path id="t" d="M26 40H94V58H70V120H50V58H26Z"/>
+  </g>
+</svg>
+</div>
+    </div>
+    <div class="duo" style="margin-top:12px">
+      <div class="stage"><div class="row"><span style="width:96px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#121211" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#121211" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#121211" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#F0481F" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span><span style="width:64px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#121211" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#121211" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#121211" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#F0481F" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span><span style="width:40px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#121211" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#121211" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#121211" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#F0481F" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span><span style="width:24px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#121211" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#121211" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#121211" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#F0481F" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span></div></div>
+      <div class="stage night"><div class="row"><span style="width:96px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span><span style="width:64px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span><span style="width:40px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span><span style="width:24px"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="HT monogram">
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M50 58H70V120H50Z"/>
+  </g>
+</svg>
+</span></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Wordmark</h2>
+    <div class="duo">
+      <div class="stage"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" role="img" aria-label="Hady Taha">
+  <g id="wordmark" fill="#121211" fill-rule="evenodd">
+    <path id="hady-H" d="M0 0H18V43.5H62V0H80V100H62V59H18V100H0Z"/>
+    <path id="hady-A" d="M95 100L135.5 0H148.5L189 100H170.93L162.42 79H121.58L113.07 100ZM142 28.57L156.15 63.5H127.85Z"/>
+    <path id="hady-D" d="M204 0H239A50 50 0 0 1 239 100H204ZM222 15.5V84.5H239A32 34.5 0 0 0 239 15.5Z"/>
+    <path id="hady-Y" d="M297 0H316.96L341 37.09L365.04 0H385L350 54V100H332V54Z"/>
+    <path id="taha-T" d="M427 0H505V15.5H475V100H457V15.5H427Z"/>
+    <path id="taha-A" d="M502 100L542.5 0H555.5L596 100H577.93L569.42 79H528.58L520.07 100ZM549 28.57L563.15 63.5H534.85Z"/>
+    <path id="taha-H" d="M611 0H629V43.5H673V0H691V100H673V59H629V100H611Z"/>
+    <path id="taha-A-2" d="M706 100L746.5 0H759.5L800 100H781.93L773.42 79H732.58L724.07 100ZM753 28.57L767.15 63.5H738.85Z"/>
+  </g>
+</svg>
+</div>
+      <div class="stage night"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 100" role="img" aria-label="Hady Taha">
+  <g id="wordmark" fill="#EDEBE5" fill-rule="evenodd">
+    <path id="hady-H" d="M0 0H18V43.5H62V0H80V100H62V59H18V100H0Z"/>
+    <path id="hady-A" d="M95 100L135.5 0H148.5L189 100H170.93L162.42 79H121.58L113.07 100ZM142 28.57L156.15 63.5H127.85Z"/>
+    <path id="hady-D" d="M204 0H239A50 50 0 0 1 239 100H204ZM222 15.5V84.5H239A32 34.5 0 0 0 239 15.5Z"/>
+    <path id="hady-Y" d="M297 0H316.96L341 37.09L365.04 0H385L350 54V100H332V54Z"/>
+    <path id="taha-T" d="M427 0H505V15.5H475V100H457V15.5H427Z"/>
+    <path id="taha-A" d="M502 100L542.5 0H555.5L596 100H577.93L569.42 79H528.58L520.07 100ZM549 28.57L563.15 63.5H534.85Z"/>
+    <path id="taha-H" d="M611 0H629V43.5H673V0H691V100H673V59H629V100H611Z"/>
+    <path id="taha-A-2" d="M706 100L746.5 0H759.5L800 100H781.93L773.42 79H732.58L724.07 100ZM753 28.57L767.15 63.5H738.85Z"/>
+  </g>
+</svg>
+</div>
+    </div>
+    <div class="notes">
+      <div><b>Drawn, not typed</b><p>Five letters built from straight strokes and one arc. They are shapes, so no font is needed to use the files.</p></div>
+      <div><b>Even colour</b><p>Horizontal strokes are slightly thinner than vertical ones and diagonals sit between, which keeps the weight even to the eye.</p></div>
+      <div><b>Spaced by eye</b><p>Each pair of letters has its own distance. T and A overlap a little; straight stems get the most room.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Favicon and profile picture</h2>
+    <div class="duo">
+      <div class="stage">
+        <div>
+          <div class="tab" style="background:#F3F2EE;color:#121211"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>HT</title>
+  <rect id="tile" width="32" height="32" rx="7" fill="#121211"/>
+  <path id="h-posts" fill="#EDEBE5" d="M4 4h4v24H4zM24 4h4v24h-4z"/>
+  <path id="t-bar" fill="#EDEBE5" d="M10 12h12v4H10z"/>
+  <path id="t-stem" fill="#FF5A2E" d="M14 16h4v12h-4z"/>
+</svg>
+<span>Hady Taha — Software Engineer</span></div>
+          <div class="icons" style="margin-top:36px"><svg style="width:64px;height:64px;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>HT</title>
+  <rect id="tile" width="32" height="32" rx="7" fill="#121211"/>
+  <path id="h-posts" fill="#EDEBE5" d="M4 4h4v24H4zM24 4h4v24h-4z"/>
+  <path id="t-bar" fill="#EDEBE5" d="M10 12h12v4H10z"/>
+  <path id="t-stem" fill="#FF5A2E" d="M14 16h4v12h-4z"/>
+</svg>
+<svg style="width:32px;height:32px;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>HT</title>
+  <rect id="tile" width="32" height="32" rx="7" fill="#121211"/>
+  <path id="h-posts" fill="#EDEBE5" d="M4 4h4v24H4zM24 4h4v24h-4z"/>
+  <path id="t-bar" fill="#EDEBE5" d="M10 12h12v4H10z"/>
+  <path id="t-stem" fill="#FF5A2E" d="M14 16h4v12h-4z"/>
+</svg>
+<svg style="width:16px;height:16px;flex:none" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>HT</title>
+  <rect id="tile" width="32" height="32" rx="7" fill="#121211"/>
+  <path id="h-posts" fill="#EDEBE5" d="M4 4h4v24H4zM24 4h4v24h-4z"/>
+  <path id="t-bar" fill="#EDEBE5" d="M10 12h12v4H10z"/>
+  <path id="t-stem" fill="#FF5A2E" d="M14 16h4v12h-4z"/>
+</svg>
+</div>
+        </div>
+      </div>
+      <div class="stage night">
+        <div class="icons">
+          <span style="width:132px;border-radius:50%;overflow:hidden;display:block"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="HT monogram">
+  <rect id="background" width="240" height="240" fill="#121211"/>
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M60 60H80V180H60Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M160 60H180V180H160Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M86 100H154V118H86Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M110 118H130V180H110Z"/>
+  </g>
+</svg>
+</span>
+          <span style="width:132px;border-radius:50%;overflow:hidden;display:block"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="HT monogram">
+  <rect id="background" width="240" height="240" fill="#F3F2EE"/>
+  <g id="monogram">
+    <path id="h-post-left" fill="#121211" d="M60 60H80V180H60Z"/>
+    <path id="h-post-right" fill="#121211" d="M160 60H180V180H160Z"/>
+    <path id="t-bar" fill="#121211" d="M86 100H154V118H86Z"/>
+    <path id="t-stem" fill="#F0481F" d="M110 118H130V180H110Z"/>
+  </g>
+</svg>
+</span>
+        </div>
+      </div>
+    </div>
+    <div class="notes">
+      <div><b>Its own drawing</b><p>The favicon is redrawn on a 32-unit grid so every edge lands on a whole pixel at 16 and 32 pixels.</p></div>
+      <div><b>Minimum sizes</b><p>Use the monogram from 24 pixels up and the favicon below that. Keep the primary logo at least 140 pixels wide.</p></div>
+      <div><b>Room to breathe</b><p>Leave clear space equal to the width of two posts on every side of the logo.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Colour</h2>
+    <div class="swatches">
+      <div class="swatch" style="background:#121211;color:#EDEBE5"><b>Charcoal</b><span>#121211</span><em>Logo on light, dark tiles</em></div>
+      <div class="swatch" style="background:#F3F2EE;color:#121211"><b>Off-white</b><span>#F3F2EE</span><em>Light backgrounds</em></div>
+      <div class="swatch" style="background:#EDEBE5;color:#121211"><b>Bone</b><span>#EDEBE5</span><em>Logo on dark</em></div>
+      <div class="swatch" style="background:#F0481F;color:#121211"><b>Orange</b><span>#F0481F</span><em>#FF5A2E on dark</em></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Directions explored</h2>
+    <div class="cards">
+      <div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 120" role="img" aria-label="Direction 1: Lintel">
+  <path fill="#121211" fill-rule="evenodd" d="M0 0H20V40H100V0H120V120H100V58H20V120H0Z"/>
+  <path fill="#F0481F" fill-rule="evenodd" d="M50 58H70V120H50Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M164 29H175.16V55.97H202.44V29H213.6V91H202.44V65.58H175.16V91H164Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M222.9 91L248.01 29H256.07L281.18 91H269.98L264.7 77.98H239.38L234.1 91ZM252.04 46.71L260.81 68.37H243.27Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M290.48 29H312.18A31 31 0 0 1 312.18 91H290.48ZM301.64 38.61V81.39H312.18A19.84 21.39 0 0 0 312.18 38.61Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M348.14 29H360.52L375.42 52L390.32 29H402.7L381 62.48V91H369.84V62.48Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M428.74 29H477.1V38.61H458.5V91H447.34V38.61H428.74Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M475.24 91L500.35 29H508.41L533.52 91H522.32L517.04 77.98H491.72L486.44 91ZM504.38 46.71L513.15 68.37H495.61Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M542.82 29H553.98V55.97H581.26V29H592.42V91H581.26V65.58H553.98V91H542.82Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M601.72 91L626.83 29H634.89L660 91H648.8L643.52 77.98H618.2L612.92 91ZM630.86 46.71L639.63 68.37H622.09Z"/>
+</svg>
+</div><div class="text"><b>1. Lintel</b><p>A monogram in which H and T share one beam, like two posts carrying a lintel. Personal, structural, and legible at 16 pixels.</p><i class="chosen">Chosen and refined</i></div></div>
+      <div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 226" role="img" aria-label="Direction 2: Four by two">
+  <path fill="#121211" fill-rule="evenodd" d="M0 0H18V43.5H70V0H88V100H70V59H18V100H0Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M114 100L151.5 0H164.5L202 100H184.11L176.24 79H139.76L131.89 100ZM158 30.37L170.42 63.5H145.58Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M228 0H266A50 50 0 0 1 266 100H228ZM246 15.5V84.5H266A32 34.5 0 0 0 266 15.5Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M342 0H361.96L386 37.09L410.04 0H430L395 54V100H377V54Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M0 126H88V141.5H53V226H35V141.5H0Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M114 226L151.5 126H164.5L202 226H184.11L176.24 205H139.76L131.89 226ZM158 156.37L170.42 189.5H145.58Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M228 126H246V169.5H298V126H316V226H298V185H246V226H228Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M342 226L379.5 126H392.5L430 226H412.11L404.24 205H367.76L359.89 226ZM386 156.37L398.42 189.5H373.58Z"/>
+</svg>
+</div><div class="text"><b>2. Four by two</b><p>Both names have four letters, so they stack into a grid with H over T in the first column. Strong in type, but it has no icon for small spaces.</p><i>Kept as an idea for a stacked version</i></div></div>
+      <div class="card"><div class="art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 120" role="img" aria-label="Direction 3: Core">
+  <path fill="#121211" fill-rule="evenodd" d="M0 0H75V39H0Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M81 0H120V75H81Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M45 81H120V120H45Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M0 45H39V120H0Z"/>
+  <path fill="#F0481F" fill-rule="evenodd" d="M45 45H75V75H45Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M164 29H175.16V55.97H202.44V29H213.6V91H202.44V65.58H175.16V91H164Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M222.9 91L248.01 29H256.07L281.18 91H269.98L264.7 77.98H239.38L234.1 91ZM252.04 46.71L260.81 68.37H243.27Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M290.48 29H312.18A31 31 0 0 1 312.18 91H290.48ZM301.64 38.61V81.39H312.18A19.84 21.39 0 0 0 312.18 38.61Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M348.14 29H360.52L375.42 52L390.32 29H402.7L381 62.48V91H369.84V62.48Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M428.74 29H477.1V38.61H458.5V91H447.34V38.61H428.74Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M475.24 91L500.35 29H508.41L533.52 91H522.32L517.04 77.98H491.72L486.44 91ZM504.38 46.71L513.15 68.37H495.61Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M542.82 29H553.98V55.97H581.26V29H592.42V91H581.26V65.58H553.98V91H542.82Z"/>
+  <path fill="#121211" fill-rule="evenodd" d="M601.72 91L626.83 29H634.89L660 91H648.8L643.52 77.98H618.2L612.92 91ZM630.86 46.71L639.63 68.37H622.09Z"/>
+</svg>
+</div><div class="text"><b>3. Core</b><p>Four modules turning round an orange core: a system built around one service. Tidy, but it could belong to any company.</p><i>Set aside</i></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Files</h2>
+    <table><tr><td>logo-primary-on-light.svg</td><td>Primary logo for light backgrounds</td></tr><tr><td>logo-primary-on-dark.svg</td><td>Primary logo for dark backgrounds</td></tr><tr><td>monogram-on-light.svg</td><td>HT monogram, two colours</td></tr><tr><td>monogram-on-dark.svg</td><td>HT monogram, two colours</td></tr><tr><td>monogram-one-colour-on-light.svg</td><td>HT monogram, one colour</td></tr><tr><td>monogram-one-colour-on-dark.svg</td><td>HT monogram, one colour</td></tr><tr><td>wordmark-on-light.svg</td><td>Wordmark</td></tr><tr><td>wordmark-on-dark.svg</td><td>Wordmark</td></tr><tr><td>favicon.svg</td><td>Favicon, drawn for 16 and 32 pixels</td></tr><tr><td>avatar-on-dark.svg</td><td>Square profile picture</td></tr><tr><td>avatar-on-light.svg</td><td>Square profile picture</td></tr><tr><td>png/avatar-on-dark-1024.png</td><td>Profile picture for GitHub and LinkedIn</td></tr><tr><td>png/avatar-on-light-1024.png</td><td>Profile picture, light</td></tr><tr><td>png/apple-touch-icon.png</td><td>Home-screen icon, 180 pixels</td></tr><tr><td>png/favicon-32.png</td><td>Favicon fallback, 32 pixels</td></tr></table>
+  </section>
+</main>
+</body>
+</html>

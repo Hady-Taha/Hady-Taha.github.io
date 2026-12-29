@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 812 120" width="812" height="120" role="img" aria-label="Hady Taha">
+  <title>Hady Taha</title>
+  <g id="monogram">
+    <path id="h-post-left" fill="#EDEBE5" d="M0 0H20V120H0Z"/>
+    <path id="h-post-right" fill="#EDEBE5" d="M100 0H120V120H100Z"/>
+    <path id="t-bar" fill="#EDEBE5" d="M26 40H94V58H26Z"/>
+    <path id="t-stem" fill="#FF5A2E" d="M50 58H70V120H50Z"/>
+  </g>
+  <g id="wordmark" fill="#EDEBE5" fill-rule="evenodd">
+    <path id="hady-H" d="M172 40H186.4V74.8H221.6V40H236V120H221.6V87.2H186.4V120H172Z"/>
+    <path id="hady-A" d="M248 120L280.4 40H290.8L323.2 120H308.74L301.94 103.2H269.26L262.46 120ZM285.6 62.86L296.92 90.8H274.28Z"/>
+    <path id="hady-D" d="M335.2 40H363.2A40 40 0 0 1 363.2 120H335.2ZM349.6 52.4V107.6H363.2A25.6 27.6 0 0 0 363.2 52.4Z"/>
+    <path id="hady-Y" d="M409.6 40H425.57L444.8 69.67L464.03 40H480L452 83.2V120H437.6V83.2Z"/>
+    <path id="taha-T" d="M513.6 40H576V52.4H552V120H537.6V52.4H513.6Z"/>
+    <path id="taha-A" d="M573.6 120L606 40H616.4L648.8 120H634.34L627.54 103.2H594.86L588.06 120ZM611.2 62.86L622.52 90.8H599.88Z"/>
+    <path id="taha-H" d="M660.8 40H675.2V74.8H710.4V40H724.8V120H710.4V87.2H675.2V120H660.8Z"/>
+    <path id="taha-A-2" d="M736.8 120L769.2 40H779.6L812 120H797.54L790.74 103.2H758.06L751.26 120ZM774.4 62.86L785.72 90.8H763.08Z"/>
+  </g>
+</svg>
