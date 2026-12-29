@@ -33,10 +33,10 @@ export default {
   // PLACEHOLDER: replace with your real address.
   email: 'your.email@example.com',
 
-  // PLACEHOLDER: replace each '#' with your profile URL.
+  // PLACEHOLDER: replace LinkedIn's '#' with your profile URL.
   socials: [
     { label: 'LinkedIn', href: '#' },
-    { label: 'GitHub', href: '#' },
+    { label: 'GitHub', href: 'https://github.com/Hady-Taha' },
   ],
 
   about: {

@@ -28,10 +28,10 @@ export default {
   // PLACEHOLDER
   email: 'your.email@example.com',
 
-  // PLACEHOLDER
+  // PLACEHOLDER: LinkedIn only.
   socials: [
     { label: 'LinkedIn', href: '#' },
-    { label: 'GitHub', href: '#' },
+    { label: 'GitHub', href: 'https://github.com/Hady-Taha' },
   ],
 
   about: {
