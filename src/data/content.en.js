@@ -30,8 +30,7 @@ export default {
 
   experienceLength: '3 years',
 
-  // PLACEHOLDER: replace with your real address.
-  email: 'your.email@example.com',
+  email: 'contact@hady-taha.com',
 
   // PLACEHOLDER: replace LinkedIn's '#' with your profile URL.
   socials: [

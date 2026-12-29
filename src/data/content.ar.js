@@ -25,8 +25,7 @@ export default {
 
   experienceLength: '3 سنوات',
 
-  // PLACEHOLDER
-  email: 'your.email@example.com',
+  email: 'contact@hady-taha.com',
 
   // PLACEHOLDER: LinkedIn only.
   socials: [
